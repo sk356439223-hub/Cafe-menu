@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+}
+
+/* MENU CONTAINER */
+.menu {
+    border: 4px solid black;
+    padding: 20px;
+
+    display: flex;
+
+    /* 🔥 Allow items to move to next line */
+    flex-wrap: wrap;
+
+    /* Optional: nice spacing */
+    gap: 15px;
+}
+
+/* MENU ITEMS */
+.item {
+    background-color: lightgreen;
+    border: 2px solid green;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+
+    /* 🔥 Each item wants 250px before wrapping */
+    flex-basis: 250px;
+}
